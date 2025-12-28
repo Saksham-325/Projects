@@ -1,23 +1,23 @@
 def add(x, y):
-    """Add two numbers"""
+    "Add two numbers"
     return x + y
 
 def subtract(x, y):
-    """Subtract two numbers"""
+    "Subtract two numbers"
     return x - y
 
 def multiply(x, y):
-    """Multiply two numbers"""
+    "Multiply two numbers"
     return x * y
 
 def divide(x, y):
-    """Divide two numbers"""
+    "Divide two numbers"
     if y == 0:
         return "Error: Cannot divide by zero!"
     return x / y
 
 def calculator():
-    """Main calculator function"""
+    "Main calculator function"
     print("=" * 40)
     print("Simple Calculator")
     print("=" * 40)
@@ -59,3 +59,4 @@ def calculator():
         else:
             print("\nInvalid choice! Please select 1, 2, 3, 4, or 5.")
     calculator()
+
